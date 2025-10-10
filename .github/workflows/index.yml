@@ -14,4 +14,4 @@ jobs:
         uses: actions/checkout@v4
 
       - name: "24f2005858@ds.study.iitm.ac.in"
-        run: echo "This step was triggered by abc@email.com"
+        run: echo "This step was triggered by 24f2005858@ds.study.iitm.ac.in"
